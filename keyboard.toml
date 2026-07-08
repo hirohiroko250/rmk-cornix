@@ -100,7 +100,7 @@ encoders = [["PgDn", "PgUp"], ["AudioVolUp", "AudioVolDown"]]
 timeout = "3s"
 
 [behavior.combo]
-timeout = "50ms"
+timeout = "150ms"
 combos = []
 
 [behavior.morse]
